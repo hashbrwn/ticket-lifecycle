@@ -5,11 +5,6 @@
 <h1>osTicket - Ticket Lifecycle: Intake Through Resolution</h1>
 This tutorial outlines the lifecycle of a ticket from intake to resolution within the open-source help desk ticketing system osTicket.<br />
 
-
-<h2>Video Demonstration</h2>
-
-- ### [YouTube: How to create, work, and resolves tickets within osTicket](https://www.youtube.com)
-
 <h2>Environments and Technologies Used</h2>
 
 - Microsoft Azure (Virtual Machines/Compute)
@@ -18,7 +13,7 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 <h2>Operating Systems Used </h2>
 
-- Windows 10</b> (21H2)
+- Windows 10 (21H2)
 
 <h2>Ticket Lifecycle Stages</h2>
 
@@ -29,26 +24,52 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 <h2>Lifecycle Stages</h2>
 
+<h3>1. Intake: a user creates a ticket</h3>
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Creating a ticket as an end user"/>
 </p>
+<!-- SCREENSHOT TO ADD: the end-user portal with the "entire mobile/online banking system is down" ticket -->
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-</p>
-<br />
-
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-</p>
-<p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+From the end-user portal (<code>http://localhost/osTicket</code>), I created a ticket as a user reporting that the <b>entire mobile/online banking system is down</b>. In real life, tickets also come in by phone, email, chat or someone stopping by your desk. Even quick fixes should get a ticket, because the data helps measure the help desk's work.
 </p>
 <br />
 
+<h3>2. Assignment: setting priority, department and SLA</h3>
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Ticket properties"/>
 </p>
+<!-- SCREENSHOT TO ADD: the ticket's properties (Priority, Department, SLA, Assigned To) -->
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+As the agent John, I reviewed the ticket's priority, department, SLA and assignee. A full banking outage is business-critical, so I set it to <b>Sev-A</b> (1 hour, 24/7) and moved it to the Online Banking department. After escalation, John could no longer see or change the ticket, which shows how departments control access.
+</p>
+<br />
+
+<h3>3. Working the issue: escalated ticket</h3>
+<p>
+<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Working the escalated ticket"/>
+</p>
+<!-- SCREENSHOT TO ADD: the escalated ticket being worked as Jane -->
+<p>
+I logged in as Jane (SysAdmins) to work the escalated outage ticket through to completion, adding updates as the issue was worked. In most ticketing systems, each update is emailed to the user so they can reply.
+</p>
+<br />
+
+<h3>4. Lower-priority tickets</h3>
+<p>
+<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Sev-B tickets"/>
+</p>
+<!-- SCREENSHOT TO ADD: the ticket list showing the Adobe and CFO laptop tickets -->
+<p>
+I created two more tickets as an end user: <b>accounting department needs Adobe upgrade, broken</b> and <b>CFO's laptop will no longer turn on</b>. Both were set to <b>Sev-B</b> (4 hours, 24/7) and the Support department, and John worked them to completion.
+</p>
+<br />
+
+<h3>5. Resolution</h3>
+<p>
+<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Resolved tickets"/>
+</p>
+<!-- SCREENSHOT TO ADD: the closed/resolved tickets list -->
+<p>
+To view the escalated ticket from the agent side, I gave myself view access to SysAdmins in the Admin Panel. I then resolved all of the tickets, closing out the full lifecycle from intake to resolution.
 </p>
 <br />
