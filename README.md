@@ -53,10 +53,9 @@ John assigned the ticket to Jane in SysAdmins. Once it moved to SysAdmins, John 
 
 <h3>4. Resolution</h3>
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Resolved ticket"/>
+<img src="images/04-ticket-resolved.png" height="80%" width="80%" alt="Closed queue showing ticket 632587 closed by Jane Doe"/>
 </p>
-<!-- SCREENSHOT TO ADD: the ticket set to Resolved/Closed -->
 <p>
-The last stage is to confirm with Karen that she can log in again, then set the ticket to <b>Resolved</b> so it closes out the full lifecycle from intake to resolution.
+With online banking confirmed working again, Jane added an internal note and set the ticket to <b>Resolved</b>. It moved to the Closed queue, completing the lifecycle from intake to resolution.
 </p>
 <br />
