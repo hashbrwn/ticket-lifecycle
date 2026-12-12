@@ -24,52 +24,39 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 <h2>Lifecycle Stages</h2>
 
-<h3>1. Intake: a user creates a ticket</h3>
+<h3>1. Intake: a user reports a problem</h3>
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Creating a ticket as an end user"/>
+<img src="images/01-ticket-queue.png" height="80%" width="80%" alt="osTicket open queue showing ticket 632587 from karen"/>
 </p>
-<!-- SCREENSHOT TO ADD: the end-user portal with the "entire mobile/online banking system is down" ticket -->
 <p>
-From the end-user portal (<code>http://localhost/osTicket</code>), I created a ticket as a user reporting that the <b>entire mobile/online banking system is down</b>. In real life, tickets also come in by phone, email, chat or someone stopping by your desk. Even quick fixes should get a ticket, because the data helps measure the help desk's work.
+The end user Karen submitted ticket <b>#632587</b>. Her subject was about an Adobe upgrade, but her message said the real problem: she could not log into the online banking system, and neither could the other tellers at her branch. In real life, tickets also come in by phone, email, chat or someone stopping by your desk. Even quick fixes should get a ticket, because the data helps measure the help desk's work.
 </p>
 <br />
 
 <h3>2. Assignment: setting priority, department and SLA</h3>
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Ticket properties"/>
+<img src="images/02-ticket-properties.png" height="80%" width="80%" alt="Ticket 632587 properties: Emergency priority, SysAdmins department, Sev-A SLA"/>
 </p>
-<!-- SCREENSHOT TO ADD: the ticket's properties (Priority, Department, SLA, Assigned To) -->
 <p>
-As the agent John, I reviewed the ticket's priority, department, SLA and assignee. A full banking outage is business-critical, so I set it to <b>Sev-A</b> (1 hour, 24/7) and moved it to the Online Banking department. After escalation, John could no longer see or change the ticket, which shows how departments control access.
-</p>
-<br />
-
-<h3>3. Working the issue: escalated ticket</h3>
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Working the escalated ticket"/>
-</p>
-<!-- SCREENSHOT TO ADD: the escalated ticket being worked as Jane -->
-<p>
-I logged in as Jane (SysAdmins) to work the escalated outage ticket through to completion, adding updates as the issue was worked. In most ticketing systems, each update is emailed to the user so they can reply.
+As the help desk agent John, I called Karen to confirm that every teller was affected. A full banking outage is business-critical, so I raised the priority from Normal to <b>Emergency</b>, set the SLA to <b>Sev-A</b> (1 hour, 24/7), chose the help topic <b>Business Critical Outage</b>, and moved the ticket to the <b>SysAdmins</b> department.
 </p>
 <br />
 
-<h3>4. Lower-priority tickets</h3>
+<h3>3. Working the issue: escalation to SysAdmins</h3>
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Sev-B tickets"/>
+<img src="images/03-ticket-updates.png" height="80%" width="80%" alt="Ticket thread: John assigns to Jane and transfers to SysAdmins; Jane posts updates"/>
 </p>
-<!-- SCREENSHOT TO ADD: the ticket list showing the Adobe and CFO laptop tickets -->
 <p>
-I created two more tickets as an end user: <b>accounting department needs Adobe upgrade, broken</b> and <b>CFO's laptop will no longer turn on</b>. Both were set to <b>Sev-B</b> (4 hours, 24/7) and the Support department, and John worked them to completion.
+John assigned the ticket to Jane in SysAdmins. Once it moved to SysAdmins, John could no longer see or change it, which shows how departments control access. Jane found that the online banking back-end server had been restarted by accident during business hours because of a configuration issue. She restarted it and posted that online banking was back up. Each update is emailed to the user so they can reply.
 </p>
 <br />
 
-<h3>5. Resolution</h3>
+<h3>4. Resolution</h3>
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Resolved tickets"/>
+<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Resolved ticket"/>
 </p>
-<!-- SCREENSHOT TO ADD: the closed/resolved tickets list -->
+<!-- SCREENSHOT TO ADD: the ticket set to Resolved/Closed -->
 <p>
-To view the escalated ticket from the agent side, I gave myself view access to SysAdmins in the Admin Panel. I then resolved all of the tickets, closing out the full lifecycle from intake to resolution.
+The last stage is to confirm with Karen that she can log in again, then set the ticket to <b>Resolved</b> so it closes out the full lifecycle from intake to resolution.
 </p>
 <br />
